@@ -1,0 +1,40 @@
+ body{
+    font-family: Verdana, sans-serif;
+    font-size:18px;
+    background-color:#963373;
+    color:#333;
+}
+
+header{
+    background-color:#8b0000;
+    color:white;
+    text-align:center;
+}
+
+h1{
+    font-size:40px;
+}
+
+caption{
+    font-size:30px;
+    color:#5a7b92;
+}
+table{
+    background-color:white;
+}
+
+th{
+    background-color:#8b0000;
+    color:white;
+    font-size:20px;
+}
+
+td{
+    font-size:18px;
+}
+
+footer{
+    background-color:#8b0000;
+    color:white;
+    text-align:center;
+}
